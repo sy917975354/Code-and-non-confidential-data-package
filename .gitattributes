@@ -1,0 +1,2 @@
+data/shareable_panel_covariates.csv filter=lfs diff=lfs merge=lfs -text
+data/shareable_panel_covariates.dta filter=lfs diff=lfs merge=lfs -text
